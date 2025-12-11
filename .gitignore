@@ -1,0 +1,15 @@
+Scripts/
+Soft_rev1/
+Lib/
+Include/
+build/
+LOG/
+dist/
+__pycache__/
+pyvenv.cfg
+CustomTkinter_icon_Windows.ico
+*.rsa
+*.pub
+*.spec
+*.exe
+venv/
